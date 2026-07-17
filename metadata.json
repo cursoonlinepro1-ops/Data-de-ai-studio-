@@ -1,0 +1,6 @@
+{
+  "name": "La Hidrosfera",
+  "description": "Una presentación interactiva de alta fidelidad sobre el agua, su ciclo, distribución global, huella hídrica y conservación ambiental.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

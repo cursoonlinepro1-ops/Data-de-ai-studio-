@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-sans), system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-display), system-ui, sans-serif;
+  --font-serif: var(--font-serif), Georgia, serif;
+}
+
+@layer base {
+  html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #F7F9FA; /* light natural gray-blue */
+    color: #2C3E50; /* elegant dark slate-blue text */
+    font-family: var(--font-sans), system-ui, sans-serif;
+    overflow-x: hidden;
+  }
+
+  /* Custom styled scrollbars for premium light theme */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #EDF2F7;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #CBD5E0;
+    border-radius: 3px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #7FB5FF; /* Soft theme accent */
+  }
+}
+
+/* Custom background grid and wave animations matching the Natural Tones palette */
+.hydro-grid {
+  background-image: radial-gradient(rgba(127, 181, 255, 0.15) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.wave-animated {
+  animation: waveMotion 12s ease-in-out infinite alternate;
+}
+
+@keyframes waveMotion {
+  0% {
+    transform: translateY(0) scaleY(1);
+  }
+  50% {
+    transform: translateY(-8px) scaleY(1.05);
+  }
+  100% {
+    transform: translateY(4px) scaleY(0.95);
+  }
+}
+
